@@ -1,0 +1,10 @@
+#logo{
+  height: 450px;
+  width: 850px;
+  background-image: url("./logo-senai.png");
+  /*ele adiciona uma imagem como fundo*/
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  align-items: center;
+}
